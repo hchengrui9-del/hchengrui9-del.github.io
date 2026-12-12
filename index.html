@@ -1139,14 +1139,14 @@
         overtone.frequency.setValueAtTime(freq * 2, now);
 
         const overtoneGain = audioCtx.createGain();
-        overtoneGain.gain.setValueAtTime(0.08, now);
+        overtoneGain.gain.setValueAtTime(0.3, now);
         overtoneGain.gain.exponentialRampToValueAtTime(0.001, now + 1.4);
 
         filter.type = 'lowpass';
         filter.frequency.setValueAtTime(900, now);
 
         gain.gain.setValueAtTime(0.0001, now);
-        gain.gain.linearRampToValueAtTime(0.045, now + 0.06);
+        gain.gain.linearRampToValueAtTime(0.22, now + 0.06);
         gain.gain.exponentialRampToValueAtTime(0.0001, now + 3.4);
 
         osc.connect(filter);
