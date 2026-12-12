@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reggie — thenocturne.me</title>
+<meta name="description" content="Reggie Huang. Building AI tools, one shipped thing at a time.">
+<style>
+  :root{--bg:#0b0e17;--card:#12172a;--text:#e8ecf6;--muted:#9aa6c4;--accent:#8ab4ff;--line:#232b47}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(1000px 500px at 80% -10%,#1b2450 0%,var(--bg) 55%);color:var(--text);
+       font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+       min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px}
+  main{max-width:640px;width:100%}
+  .moon{font-size:15px;letter-spacing:.35em;color:var(--muted);text-transform:uppercase;margin-bottom:18px}
+  h1{font-size:clamp(40px,8vw,64px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+  h1 span{color:var(--accent)}
+  p.lead{margin-top:18px;font-size:18px;line-height:1.65;color:var(--muted)}
+  .cards{margin-top:34px;display:grid;gap:14px}
+  a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;
+         padding:18px 20px;text-decoration:none;color:var(--text)}
+  a.card:hover{border-color:var(--accent)}
+  .card b{font-size:17px}
+  .card small{display:block;margin-top:5px;color:var(--muted);line-height:1.55;font-size:14px}
+  .links{margin-top:30px;display:flex;gap:18px;flex-wrap:wrap}
+  .links a{color:var(--accent);text-decoration:none;font-size:15px}
+  footer{margin-top:44px;color:#5d688a;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <div class="moon">&#9790; The Nocturne</div>
+  <h1>Hi, I'm <span>Reggie</span>.</h1>
+  <p class="lead">Data science freshman in Xiamen, building AI tools with a small team of agents. I ship small, real things and learn in public.</p>
+  <div class="cards">
+    <a class="card" href="https://github.com/hchengrui9-del/quota-pilot">
+      <b>quota-pilot</b>
+      <small>CLI + MCP manager for Chinese LLM free quotas — know what you have left before it expires.</small>
+    </a>
+    <a class="card" href="https://github.com/hchengrui9-del/solana-token-survival-index">
+      <b>Solana Token Survival Index</b>
+      <small>How long do new Solana tokens actually live? Day-7 and day-30 survival, measured.</small>
+    </a>
+  </div>
+  <div class="links">
+    <a href="https://github.com/hchengrui9-del">GitHub</a>
+    <a href="https://x.com/ReggieCRight">X</a>
+    <a href="mailto:hchengrui9@gmail.com">Email</a>
+  </div>
+  <footer>thenocturne.me · built at night, obviously</footer>
+</main>
+</body>
+</html>
